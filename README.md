@@ -27,5 +27,6 @@ the plugins.
 
 Asheron's Call and its client files are © Warner Bros. Entertainment (originally Turbine). These are the
 unmodified files as preserved by the community for use with private, non-commercial emulator servers. This repo
-claims no rights to them and is not affiliated with Warner Bros. or Turbine. If you hold the rights and want them
+claims no rights to them and is not affiliated with Warner Bros. or Turbine. The GPL-3.0 [LICENSE](LICENSE) covers only
+this repo's own text (this README), not the release files. If you hold the rights and want them
 removed, open an issue.
